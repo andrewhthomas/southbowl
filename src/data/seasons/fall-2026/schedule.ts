@@ -14,9 +14,9 @@ export const scheduledWeeks: ScheduledWeek[] = [
   { week: 8, date: "10/29/2026", pairs: [[12, 9], [10, 5], [7, 11], [4, 6], [2, 3], [8, 1]] },
   { week: 9, date: "11/05/2026", pairs: [[6, 1], [2, 11], [8, 12], [3, 5], [4, 9], [7, 10]] },
   { week: 10, date: "11/19/2026", pairs: [[3, 10], [8, 9], [4, 1], [2, 7], [5, 11], [12, 6]] },
-  { week: 11, date: "11/19/2026", pairs: [[8, 4], [7, 3], [6, 9], [11, 10], [12, 1], [5, 2]] },
-  { week: 12, date: "12/03/2026", pairs: [] }, // Position Round
-  { week: 13, date: "12/10/2026", pairs: [] }, // Divisional Position Round
-  { week: 14, date: "12/17/2026", pairs: [] }, // Divisional Position Round
-  { week: 15, date: "01/07/2027", pairs: [] }, // Divisional Position Round
+  { week: 11, date: "12/03/2026", pairs: [[8, 4], [7, 3], [6, 9], [11, 10], [12, 1], [5, 2]] },
+  { week: 12, date: "12/10/2026", pairs: [] }, // Position Round
+  { week: 13, date: "12/17/2026", pairs: [] }, // Divisional Position Round
+  { week: 14, date: "01/07/2027", pairs: [] }, // Divisional Position Round
+  { week: 15, date: "01/14/2027", pairs: [] }, // Divisional Position Round
 ];
